@@ -1,0 +1,29 @@
+# Model weights (too large for git — download separately)
+weights/
+*.pkl
+*.pt
+*.pth
+
+# Output files
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
